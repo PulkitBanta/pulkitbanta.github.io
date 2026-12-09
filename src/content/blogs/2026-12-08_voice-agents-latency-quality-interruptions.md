@@ -1,6 +1,6 @@
 ---
 title: 'Voice agents: latency, quality, interruptions'
-description: 'Building a voice agent end to end: input sampling, STT - LLM - TTS, WebSockets, interruptions, tool calls, and managed vs custom engines compared on latency.'
+description: 'What makes voice agents feel human: input sampling, the STT → LLM → TTS pipeline, handling interruptions and tool calls, and where latency comes from in custom vs managed engines.'
 pubDate: '2026-12-08'
 ---
 
